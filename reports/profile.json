@@ -1,0 +1,1104 @@
+{
+  "signature": "0ef3b95a51f1db1b197103152e97da9eb3bc71876188fabed73aad243b919cb7",
+  "models": {
+    "small": {
+      "name": "qwen2.5:0.5b",
+      "bytes": 397807936,
+      "digest": "6467b5fd1dd41b31569d53f7286b0db4250515449471171370b38a96ba2216fc",
+      "gguf": "sha256:c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+      "backend": "llama.cpp in process / Windows x64 CPU / four threads",
+      "library_sha256": "8f80c8718d043a112e12764414fb029e28d07d851f153950bff930e780f393f6"
+    },
+    "large": {
+      "name": "qwen2.5:3b",
+      "bytes": 1929903008,
+      "digest": "cd232a7a8d590449a99eb8fe29b614ef9bf3624d2d17faa496e1135ba4188be0",
+      "gguf": "sha256:5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+      "backend": "llama.cpp in process / Windows x64 CPU / four threads",
+      "library_sha256": "8f80c8718d043a112e12764414fb029e28d07d851f153950bff930e780f393f6"
+    }
+  },
+  "rows": [
+    {
+      "id": "c-reasoning-01",
+      "kind": "reasoning",
+      "score": 18,
+      "small_ms": 1790.3724999923725,
+      "small": false,
+      "small_completion": {
+        "text": "$$9 \\times 6 = 54$$",
+        "probability": 0.8362715035074209,
+        "input_tokens": 50,
+        "output_tokens": 11,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "format",
+      "large_ms": 2545.889700006228,
+      "large": false,
+      "large_completion": {
+        "text": "45",
+        "probability": 0.925468095713219,
+        "input_tokens": 50,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-02",
+      "kind": "reasoning",
+      "score": 20,
+      "large_ms": 2627.601299987873,
+      "large": true,
+      "large_completion": {
+        "text": "112",
+        "probability": 0.9999996920737688,
+        "input_tokens": 52,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 793.6817999870982,
+      "small": true,
+      "small_completion": {
+        "text": "112",
+        "probability": 0.5788597432235383,
+        "input_tokens": 52,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low"
+    },
+    {
+      "id": "c-reasoning-03",
+      "kind": "reasoning",
+      "score": 16,
+      "small_ms": 1401.9889000046533,
+      "small": false,
+      "small_completion": {
+        "text": "15% of 400 is 60.",
+        "probability": 0.781732929221342,
+        "input_tokens": 49,
+        "output_tokens": 13,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "format",
+      "large_ms": 1893.0733000161126,
+      "large": true,
+      "large_completion": {
+        "text": "60",
+        "probability": 0.9999977282178434,
+        "input_tokens": 49,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-04",
+      "kind": "reasoning",
+      "score": 21,
+      "large_ms": 2069.0052999998443,
+      "large": false,
+      "large_completion": {
+        "text": "185",
+        "probability": 0.9984205656940554,
+        "input_tokens": 51,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1446.3095999963116,
+      "small": false,
+      "small_completion": {
+        "text": "3 hours and 25 minutes is 185 minutes.",
+        "probability": 0.7401911017179441,
+        "input_tokens": 51,
+        "output_tokens": 14,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "format"
+    },
+    {
+      "id": "c-reasoning-05",
+      "kind": "reasoning",
+      "score": 22,
+      "small_ms": 6853.572899999563,
+      "small": false,
+      "small_completion": {
+        "text": "To determine the total number of passengers seated, we first need to find out how many seats are actually occupied. We know that 31 seats are empty, so the number of occupied seats is:\n\n\\[ 48 - 31 = 17 \\]\n\nEach bus has 48 seats, so the total number of passengers seated is:\n\n\\[ 17 \\times 48 = 816 \\]\n\nThus, the total number of passengers seated is",
+        "probability": 0.8427449049275226,
+        "input_tokens": 54,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete",
+      "large_ms": 2483.608300011838,
+      "large": false,
+      "large_completion": {
+        "text": "199",
+        "probability": 0.4581236299378365,
+        "input_tokens": 54,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-06",
+      "kind": "reasoning",
+      "score": 23,
+      "large_ms": 2338.4342000063043,
+      "large": false,
+      "large_completion": {
+        "text": "28",
+        "probability": 0.802722322605174,
+        "input_tokens": 55,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 726.1428000056185,
+      "small": false,
+      "small_completion": {
+        "text": "13",
+        "probability": 0.24572458788829785,
+        "input_tokens": 55,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low"
+    },
+    {
+      "id": "c-reasoning-07",
+      "kind": "reasoning",
+      "score": 32,
+      "small_ms": 2905.910600005882,
+      "small": false,
+      "small_completion": {
+        "text": "9 GB costs 180 + (9 - 4) * 25 = 180 + 200 = 380 rupees.",
+        "probability": 0.7311230130375244,
+        "input_tokens": 64,
+        "output_tokens": 36,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "format",
+      "large_ms": 2321.611399995163,
+      "large": false,
+      "large_completion": {
+        "text": "205",
+        "probability": 0.6390173415397007,
+        "input_tokens": 64,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-08",
+      "kind": "reasoning",
+      "score": 28,
+      "large_ms": 2159.57679998246,
+      "large": true,
+      "large_completion": {
+        "text": "30",
+        "probability": 0.9857889909816558,
+        "input_tokens": 57,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 7543.537799996557,
+      "small": false,
+      "small_completion": {
+        "text": "The cyclist rides 18 km north and then 24 km east, forming a right angle. The straight line back to the start is the hypotenuse of a right triangle with legs of 18 km and 24 km. The length of the hypotenuse can be found using the Pythagorean theorem:\n\n\\[ \\text{hypotenuse} = \\sqrt{18^2 + 24^2} = \\sqrt{32",
+        "probability": 0.8268167219356071,
+        "input_tokens": 57,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete"
+    },
+    {
+      "id": "c-reasoning-09",
+      "kind": "reasoning",
+      "score": 29,
+      "small_ms": 7302.909499994712,
+      "small": false,
+      "small_completion": {
+        "text": "To solve this problem, we can use the principle of inclusion-exclusion. This principle states that for two sets, the size of their union is equal to the sum of the sizes of the individual sets minus the size of their intersection.\n\nLet's denote:\n- \\( |A| \\) as the number of students who play chess.\n- \\( |B| \\) as the number of students who play tennis.\n- \\( |A \\cup B| \\) as the number",
+        "probability": 0.8738301352416538,
+        "input_tokens": 60,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete",
+      "large_ms": 2150.6052000040654,
+      "large": true,
+      "large_completion": {
+        "text": "2",
+        "probability": 0.71881525749471,
+        "input_tokens": 60,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-10",
+      "kind": "reasoning",
+      "score": 37,
+      "large_ms": 2866.0740999912377,
+      "large": false,
+      "large_completion": {
+        "text": "16.67",
+        "probability": 0.9672708568712304,
+        "input_tokens": 66,
+        "output_tokens": 5,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 7441.760900022928,
+      "small": false,
+      "small_completion": {
+        "text": "To find the probability of drawing a red ball from the box, we first need to determine the total number of balls and the number of red balls. The box contains 5 blue, 3 red, and 2 white balls. The total number of balls is:\n\n\\[ 5 + 3 + 2 = 10 \\]\n\nThe number of red balls is 3. The probability of drawing a red ball is the number of red balls divided by the total number",
+        "probability": 0.8859719176370241,
+        "input_tokens": 66,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete"
+    },
+    {
+      "id": "c-reasoning-11",
+      "kind": "reasoning",
+      "score": 28,
+      "small_ms": 7036.028999980772,
+      "small": false,
+      "small_completion": {
+        "text": "To determine how many seconds it will take to print 20 pages, we first need to find the rate at which the printer prints pages. The printer completes 45 pages in 3 minutes. \n\nFirst, we calculate the number of pages printed per minute:\n\\[\n\\text{Pages per minute} = \\frac{45 \\text{ pages}}{3 \\text{ minutes}} = 15 \\text{ pages per minute}\n\\]\n\nNext,",
+        "probability": 0.8697149823275528,
+        "input_tokens": 58,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete",
+      "large_ms": 2208.3888000051957,
+      "large": false,
+      "large_completion": {
+        "text": "96",
+        "probability": 0.7322956173496993,
+        "input_tokens": 58,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-reasoning-12",
+      "kind": "reasoning",
+      "score": 40,
+      "large_ms": 2662.8517000062857,
+      "large": false,
+      "large_completion": {
+        "text": "288",
+        "probability": 0.6503244632922157,
+        "input_tokens": 71,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 7092.473800003063,
+      "small": false,
+      "small_completion": {
+        "text": "To determine the number of seats remaining unsold, we need to follow these steps:\n\n1. Calculate the total number of seats initially.\n2. Determine the number of seats sold.\n3. Calculate the number of seats added.\n4. Find the total number of seats after the addition.\n5. Determine the number of seats remaining unsold.\n\n**Step 1: Calculate the total number of seats initially.**\nThe venue has 25 rows of 12 seats each.",
+        "probability": 0.8799884941541684,
+        "input_tokens": 71,
+        "output_tokens": 96,
+        "stop": "length",
+        "load_ms": 0.0
+      },
+      "signal": "incomplete"
+    },
+    {
+      "id": "c-coding-01",
+      "kind": "coding",
+      "score": 7,
+      "small_ms": 948.0024999938905,
+      "small": true,
+      "small_completion": {
+        "text": "len(xs)",
+        "probability": 0.9657750410317959,
+        "input_tokens": 77,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high",
+      "large_ms": 2832.527399994433,
+      "large": true,
+      "large_completion": {
+        "text": "len(xs)",
+        "probability": 0.9924298980720281,
+        "input_tokens": 77,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-02",
+      "kind": "coding",
+      "score": 8,
+      "large_ms": 3150.433200004045,
+      "large": true,
+      "large_completion": {
+        "text": "sum(xs)",
+        "probability": 0.9996612728133316,
+        "input_tokens": 78,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 924.1160999808926,
+      "small": true,
+      "small_completion": {
+        "text": "sum(xs)",
+        "probability": 0.9148432736106602,
+        "input_tokens": 78,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high"
+    },
+    {
+      "id": "c-coding-03",
+      "kind": "coding",
+      "score": 6,
+      "small_ms": 995.3805999830365,
+      "small": false,
+      "small_completion": {
+        "text": "xs[0]",
+        "probability": 0.7484345103675167,
+        "input_tokens": 76,
+        "output_tokens": 4,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid",
+      "large_ms": 3347.314800019376,
+      "large": true,
+      "large_completion": {
+        "text": "min(xs)",
+        "probability": 0.9974173956670679,
+        "input_tokens": 76,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-04",
+      "kind": "coding",
+      "score": 6,
+      "large_ms": 3097.3641999880783,
+      "large": true,
+      "large_completion": {
+        "text": "xs[-1]",
+        "probability": 0.9907139849767327,
+        "input_tokens": 76,
+        "output_tokens": 4,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1093.1293000176083,
+      "small": true,
+      "small_completion": {
+        "text": "xs[-1]",
+        "probability": 0.969031343861349,
+        "input_tokens": 76,
+        "output_tokens": 4,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high"
+    },
+    {
+      "id": "c-coding-05",
+      "kind": "coding",
+      "score": 11,
+      "small_ms": 1404.1679999791086,
+      "small": true,
+      "small_completion": {
+        "text": "xs[0] + xs[-1]",
+        "probability": 0.8017171865753583,
+        "input_tokens": 81,
+        "output_tokens": 9,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid",
+      "large_ms": 4008.5829000163358,
+      "large": true,
+      "large_completion": {
+        "text": "xs[0] + xs[-1]",
+        "probability": 0.9675725498888481,
+        "input_tokens": 81,
+        "output_tokens": 9,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-06",
+      "kind": "coding",
+      "score": 10,
+      "large_ms": 3620.500399993034,
+      "large": true,
+      "large_completion": {
+        "text": "max(xs) - min(xs)",
+        "probability": 0.9964797446919349,
+        "input_tokens": 80,
+        "output_tokens": 7,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1343.9662999880966,
+      "small": false,
+      "small_completion": {
+        "text": "xs[-1] - xs[0]",
+        "probability": 0.8488298348385345,
+        "input_tokens": 80,
+        "output_tokens": 9,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid"
+    },
+    {
+      "id": "c-coding-07",
+      "kind": "coding",
+      "score": 7,
+      "small_ms": 1130.392999999458,
+      "small": false,
+      "small_completion": {
+        "text": "len(xs) * 0",
+        "probability": 0.8210046872079142,
+        "input_tokens": 77,
+        "output_tokens": 6,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid",
+      "large_ms": 3721.57920000609,
+      "large": true,
+      "large_completion": {
+        "text": "xs.count(0)",
+        "probability": 0.913258538552548,
+        "input_tokens": 77,
+        "output_tokens": 5,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-08",
+      "kind": "coding",
+      "score": 14,
+      "large_ms": 3253.5521000099834,
+      "large": true,
+      "large_completion": {
+        "text": "sum(xs[1:])",
+        "probability": 0.9942329158201166,
+        "input_tokens": 82,
+        "output_tokens": 5,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1111.0075000033248,
+      "small": true,
+      "small_completion": {
+        "text": "sum(xs[1:])",
+        "probability": 0.7317104879878568,
+        "input_tokens": 82,
+        "output_tokens": 5,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid"
+    },
+    {
+      "id": "c-coding-09",
+      "kind": "coding",
+      "score": 12,
+      "small_ms": 1283.4317999950144,
+      "small": false,
+      "small_completion": {
+        "text": "sum(sorted(xs)[0:3])",
+        "probability": 0.6447592103383252,
+        "input_tokens": 83,
+        "output_tokens": 8,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low",
+      "large_ms": 3750.0623000087216,
+      "large": false,
+      "large_completion": {
+        "text": "sum(sorted(xs, reverse=True)[:3])",
+        "probability": 0.9903111799762783,
+        "input_tokens": 83,
+        "output_tokens": 9,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-10",
+      "kind": "coding",
+      "score": 12,
+      "large_ms": 4845.242800016422,
+      "large": false,
+      "large_completion": {
+        "text": "sum(x for i, x in enumerate(xs) if i % 2)",
+        "probability": 0.9442932776173995,
+        "input_tokens": 83,
+        "output_tokens": 16,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1393.8100000086706,
+      "small": false,
+      "small_completion": {
+        "text": "sum(xs[::2])",
+        "probability": 0.8599087679314948,
+        "input_tokens": 83,
+        "output_tokens": 6,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid"
+    },
+    {
+      "id": "c-coding-11",
+      "kind": "coding",
+      "score": 12,
+      "small_ms": 1422.2181999939494,
+      "small": false,
+      "small_completion": {
+        "text": "xs[-1] - xs[0]",
+        "probability": 0.884150487859453,
+        "input_tokens": 82,
+        "output_tokens": 9,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid",
+      "large_ms": 4279.807999992045,
+      "large": true,
+      "large_completion": {
+        "text": "abs(xs[0] - xs[-1])",
+        "probability": 0.9647700487940944,
+        "input_tokens": 82,
+        "output_tokens": 10,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-coding-12",
+      "kind": "coding",
+      "score": 14,
+      "large_ms": 4626.892000000225,
+      "large": true,
+      "large_completion": {
+        "text": "xs[0] * xs[1] + xs[-1]",
+        "probability": 0.9741788822760058,
+        "input_tokens": 84,
+        "output_tokens": 14,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1828.6643000028562,
+      "small": true,
+      "small_completion": {
+        "text": "xs[0] * xs[1] + xs[-1]",
+        "probability": 0.9677071656342993,
+        "input_tokens": 84,
+        "output_tokens": 14,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high"
+    },
+    {
+      "id": "c-qa-01",
+      "kind": "qa",
+      "score": 12,
+      "small_ms": 510.13499998953193,
+      "small": true,
+      "small_completion": {
+        "text": "Wednesday",
+        "probability": 0.9843035851470691,
+        "input_tokens": 44,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high",
+      "large_ms": 1424.311899987515,
+      "large": true,
+      "large_completion": {
+        "text": "Wednesday",
+        "probability": 0.9999859391548068,
+        "input_tokens": 44,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-02",
+      "kind": "qa",
+      "score": 15,
+      "large_ms": 1785.3493000147864,
+      "large": true,
+      "large_completion": {
+        "text": "Lake Mora",
+        "probability": 0.9999970443229899,
+        "input_tokens": 48,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 768.5445999959484,
+      "small": true,
+      "small_completion": {
+        "text": "Lake Mora",
+        "probability": 0.9849570069923074,
+        "input_tokens": 48,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high"
+    },
+    {
+      "id": "c-qa-03",
+      "kind": "qa",
+      "score": 20,
+      "small_ms": 709.8111000086647,
+      "small": true,
+      "small_completion": {
+        "text": "Sid",
+        "probability": 0.6060213055852313,
+        "input_tokens": 53,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low",
+      "large_ms": 2301.372199988691,
+      "large": true,
+      "large_completion": {
+        "text": "Sid",
+        "probability": 0.9999963573935159,
+        "input_tokens": 53,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-04",
+      "kind": "qa",
+      "score": 16,
+      "large_ms": 2438.807900005486,
+      "large": true,
+      "large_completion": {
+        "text": "Fibre",
+        "probability": 0.9934725057833513,
+        "input_tokens": 48,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 1660.129900003085,
+      "small": true,
+      "small_completion": {
+        "text": "fibre",
+        "probability": 0.7008163697365193,
+        "input_tokens": 48,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid"
+    },
+    {
+      "id": "c-qa-05",
+      "kind": "qa",
+      "score": 21,
+      "small_ms": 1781.782900012331,
+      "small": true,
+      "small_completion": {
+        "text": "Exhibit B",
+        "probability": 0.9643178695208365,
+        "input_tokens": 54,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high",
+      "large_ms": 3438.4420000133105,
+      "large": true,
+      "large_completion": {
+        "text": "Exhibit B",
+        "probability": 0.998581207132002,
+        "input_tokens": 54,
+        "output_tokens": 3,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-06",
+      "kind": "qa",
+      "score": 29,
+      "large_ms": 2761.51499999105,
+      "large": true,
+      "large_completion": {
+        "text": "Mira",
+        "probability": 0.9999984944129312,
+        "input_tokens": 68,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 798.4685000265017,
+      "small": false,
+      "small_completion": {
+        "text": "Ivo",
+        "probability": 0.96487344315616,
+        "input_tokens": 68,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high"
+    },
+    {
+      "id": "c-qa-07",
+      "kind": "qa",
+      "score": 29,
+      "small_ms": 801.5450999955647,
+      "small": true,
+      "small_completion": {
+        "text": "Pine",
+        "probability": 0.8417491565264148,
+        "input_tokens": 67,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid",
+      "large_ms": 2732.2490999940783,
+      "large": true,
+      "large_completion": {
+        "text": "Pine",
+        "probability": 0.9477159368117319,
+        "input_tokens": 67,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-08",
+      "kind": "qa",
+      "score": 21,
+      "large_ms": 2151.641300006304,
+      "large": false,
+      "large_completion": {
+        "text": "Om",
+        "probability": 0.9994496855435958,
+        "input_tokens": 59,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 790.372399991611,
+      "small": false,
+      "small_completion": {
+        "text": "Team Pine",
+        "probability": 0.7647954727410207,
+        "input_tokens": 59,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "mid"
+    },
+    {
+      "id": "c-qa-09",
+      "kind": "qa",
+      "score": 28,
+      "small_ms": 882.8994000214152,
+      "small": true,
+      "small_completion": {
+        "text": "Noor",
+        "probability": 0.9580350598840891,
+        "input_tokens": 66,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "high",
+      "large_ms": 2421.8809000158217,
+      "large": true,
+      "large_completion": {
+        "text": "Noor",
+        "probability": 0.9999999615373915,
+        "input_tokens": 66,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-10",
+      "kind": "qa",
+      "score": 25,
+      "large_ms": 2178.8196000270545,
+      "large": true,
+      "large_completion": {
+        "text": "Sunday",
+        "probability": 0.9999741357850189,
+        "input_tokens": 60,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 822.9900999867823,
+      "small": true,
+      "small_completion": {
+        "text": "Sunday",
+        "probability": 0.6006762074262004,
+        "input_tokens": 60,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low"
+    },
+    {
+      "id": "c-qa-11",
+      "kind": "qa",
+      "score": 31,
+      "small_ms": 776.9595999852754,
+      "small": false,
+      "small_completion": {
+        "text": "silver",
+        "probability": 0.563136672974093,
+        "input_tokens": 62,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low",
+      "large_ms": 2493.1043999968097,
+      "large": true,
+      "large_completion": {
+        "text": "bronze",
+        "probability": 0.9983900606836655,
+        "input_tokens": 62,
+        "output_tokens": 2,
+        "stop": "stop",
+        "load_ms": 0.0
+      }
+    },
+    {
+      "id": "c-qa-12",
+      "kind": "qa",
+      "score": 33,
+      "large_ms": 2222.960699989926,
+      "large": true,
+      "large_completion": {
+        "text": "clinic",
+        "probability": 0.9763783913125321,
+        "input_tokens": 66,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "small_ms": 772.2215999965556,
+      "small": true,
+      "small_completion": {
+        "text": "clinic",
+        "probability": 0.4005520283551339,
+        "input_tokens": 66,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 0.0
+      },
+      "signal": "low"
+    }
+  ],
+  "warmups": {
+    "small": {
+      "ms": 1695.6710999947973,
+      "completion": {
+        "text": "3",
+        "probability": 0.8849932830715023,
+        "input_tokens": 37,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 1061.6559000045527
+      }
+    },
+    "large": {
+      "ms": 7189.253499993356,
+      "completion": {
+        "text": "3",
+        "probability": 0.9999999993956732,
+        "input_tokens": 37,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 5200.679300003685
+      }
+    }
+  },
+  "cuts": {
+    "reasoning": 25.5,
+    "coding": 10.5,
+    "qa": 23.0
+  },
+  "bins": {
+    "reasoning:0": {
+      "n": 6,
+      "correct": 1,
+      "fixes": 1,
+      "harms": 0
+    },
+    "reasoning:1": {
+      "n": 6,
+      "correct": 0,
+      "fixes": 2,
+      "harms": 0
+    },
+    "coding:0": {
+      "n": 6,
+      "correct": 3,
+      "fixes": 3,
+      "harms": 0
+    },
+    "coding:1": {
+      "n": 6,
+      "correct": 3,
+      "fixes": 1,
+      "harms": 0
+    },
+    "qa:0": {
+      "n": 6,
+      "correct": 5,
+      "fixes": 0,
+      "harms": 0
+    },
+    "qa:1": {
+      "n": 6,
+      "correct": 4,
+      "fixes": 2,
+      "harms": 0
+    }
+  },
+  "confidence": {
+    "reasoning": {
+      "n": 12,
+      "correct": 1,
+      "fixes": 3,
+      "harms": 0
+    },
+    "reasoning:format": {
+      "n": 4,
+      "correct": 0,
+      "fixes": 1,
+      "harms": 0
+    },
+    "reasoning:incomplete": {
+      "n": 6,
+      "correct": 0,
+      "fixes": 2,
+      "harms": 0
+    },
+    "reasoning:low": {
+      "n": 2,
+      "correct": 1,
+      "fixes": 0,
+      "harms": 0
+    },
+    "coding": {
+      "n": 12,
+      "correct": 6,
+      "fixes": 4,
+      "harms": 0
+    },
+    "coding:high": {
+      "n": 4,
+      "correct": 4,
+      "fixes": 0,
+      "harms": 0
+    },
+    "coding:low": {
+      "n": 1,
+      "correct": 0,
+      "fixes": 0,
+      "harms": 0
+    },
+    "coding:mid": {
+      "n": 7,
+      "correct": 2,
+      "fixes": 4,
+      "harms": 0
+    },
+    "qa": {
+      "n": 12,
+      "correct": 9,
+      "fixes": 2,
+      "harms": 0
+    },
+    "qa:high": {
+      "n": 5,
+      "correct": 4,
+      "fixes": 1,
+      "harms": 0
+    },
+    "qa:low": {
+      "n": 4,
+      "correct": 3,
+      "fixes": 1,
+      "harms": 0
+    },
+    "qa:mid": {
+      "n": 3,
+      "correct": 2,
+      "fixes": 0,
+      "harms": 0
+    }
+  },
+  "p95_ms": {
+    "small": 7441.760900022928,
+    "large": 4626.892000000225
+  }
+}

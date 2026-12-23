@@ -1,0 +1,95 @@
+[login]
+Please unlock my portal account
+Need help changing the forgotten password
+Campus sign in screen keeps looping
+My OTP is delayed
+Lost access to the authenticator
+Invalid login on all browsers
+Two factor verification sends nothing to my phone
+After paying tuition I got locked out of every app
+Where can I update my pasword
+Cannot use any service since changing phones
+
+[wifi]
+The wifi here is unusable
+Internet is slow on my laptop
+Campus network drops at night
+Wireless unavailable near the library
+I get disconnected from eduroam
+No connection in our dormitory
+Everyone in my hostel is offline
+My phone cannot find the hotspot
+Signal disappears near the lecture hall
+Moodle works on mobile data but not on campus wifi
+
+[mail]
+My campus email bounces
+Outlook deletes my messages
+Cannot send mail to my professor
+The inbox never refreshes
+Email forwarding is broken
+My storage quota for messages was exceeded
+How can I attach files to outgoing mails
+Stop lab alerts landing in the junk folder
+I changed my portal password and Outlook stopped syncing
+No emails including my fee receipt reach me
+
+[lms]
+Please check my quiz result
+Homework submission button is disabled
+LMS says my assignment is late
+Moodle cannot play a lecture
+Why are my grades hidden
+I need the class recordings
+The course content fails to download
+I registered yesterday but the learning platform has no slides
+Where are the tasks my instructor posted
+Internet is fine but my online exam froze
+
+[fees]
+I paid my fees yesterday
+Pending tuition refund
+The receipt link does not open
+My payment was declined
+Charged an extra amount on my bill
+Wrong dues on the portal
+Why did the college take money twice
+Need a copy of the transaction invoice
+Tuition is paid but my outstanding balance never changed
+My bank confirmed the debit for registration but the portal shows unpaid
+
+[registration]
+Can I change my elective
+Need a new section this semester
+Class registration is unavailable
+Looking to drop my lab
+Can I get on the waitlist for physics
+Conflicting slots in my timetable
+How do I swap subjects
+I am missing a prerequisite to enroll
+All seats taken in the lecture I want
+Paid my fees but the add course button is greyed out
+
+[card]
+Reissue a lost ID
+Blocked student card
+Campus entry pass renewal
+Badge has a crack
+My ID photo is outdated
+How do I get through the gate with a broken pass
+Student identity document got stolen
+Where can I pick up my replacement
+The reader at the library entrance rejects my campus badge
+Payment succeeded for a duplicate but where do I collect my ID
+
+[library]
+Library renewal request
+An overdue book needs returning
+Help with a journal article
+Cannot borrow more textbooks
+The catalogue shows no results
+My loans are missing
+Return fine still showing after I paid
+Research papers will not open at home
+Is there a digital copy of this reference
+I need to extend a textbook loan for my course

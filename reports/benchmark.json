@@ -1,0 +1,374 @@
+{
+  "status": "complete",
+  "seed": 612,
+  "models": {
+    "small": {
+      "name": "qwen2.5:0.5b",
+      "bytes": 397807936,
+      "digest": "6467b5fd1dd41b31569d53f7286b0db4250515449471171370b38a96ba2216fc",
+      "gguf": "sha256:c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+      "backend": "llama.cpp in process / Windows x64 CPU / four threads",
+      "library_sha256": "8f80c8718d043a112e12764414fb029e28d07d851f153950bff930e780f393f6"
+    },
+    "large": {
+      "name": "qwen2.5:3b",
+      "bytes": 1929903008,
+      "digest": "cd232a7a8d590449a99eb8fe29b614ef9bf3624d2d17faa496e1135ba4188be0",
+      "gguf": "sha256:5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+      "backend": "llama.cpp in process / Windows x64 CPU / four threads",
+      "library_sha256": "8f80c8718d043a112e12764414fb029e28d07d851f153950bff930e780f393f6"
+    }
+  },
+  "summary": {
+    "adaptive": {
+      "n": 36,
+      "correct": 22,
+      "accuracy": 0.6111111111111112,
+      "requests": 45,
+      "p95_ms": 10410.0805,
+      "first_p95_ms": 10712.6114,
+      "hits": 9,
+      "hit_rate": 0.2,
+      "by_family": {
+        "reasoning": {
+          "n": 12,
+          "correct": 2,
+          "accuracy": 0.16666666666666666
+        },
+        "coding": {
+          "n": 12,
+          "correct": 8,
+          "accuracy": 0.6666666666666666
+        },
+        "qa": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        }
+      },
+      "calls": {
+        "large": 30,
+        "small": 21
+      },
+      "retries": 15,
+      "late": 0,
+      "credits": 171,
+      "estimated_usd": 0.0171,
+      "input_tokens": 3317,
+      "output_tokens": 926,
+      "statuses": {
+        "ok": 44,
+        "uncertain": 1
+      }
+    },
+    "always_large": {
+      "n": 36,
+      "correct": 21,
+      "accuracy": 0.5833333333333334,
+      "requests": 45,
+      "p95_ms": 5632.1694,
+      "first_p95_ms": 5775.3908,
+      "hits": 9,
+      "hit_rate": 0.2,
+      "by_family": {
+        "reasoning": {
+          "n": 12,
+          "correct": 2,
+          "accuracy": 0.16666666666666666
+        },
+        "coding": {
+          "n": 12,
+          "correct": 8,
+          "accuracy": 0.6666666666666666
+        },
+        "qa": {
+          "n": 12,
+          "correct": 11,
+          "accuracy": 0.9166666666666666
+        }
+      },
+      "calls": {
+        "large": 36
+      },
+      "retries": 0,
+      "late": 0,
+      "credits": 180,
+      "estimated_usd": 0.018,
+      "input_tokens": 2323,
+      "output_tokens": 170,
+      "statuses": {
+        "ok": 45
+      }
+    },
+    "rule": {
+      "n": 36,
+      "correct": 18,
+      "accuracy": 0.5,
+      "requests": 45,
+      "p95_ms": 9226.7314,
+      "first_p95_ms": 9226.7314,
+      "hits": 7,
+      "hit_rate": 0.15555555555555556,
+      "by_family": {
+        "reasoning": {
+          "n": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "coding": {
+          "n": 12,
+          "correct": 6,
+          "accuracy": 0.5
+        },
+        "qa": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        }
+      },
+      "calls": {
+        "large": 11,
+        "small": 27
+      },
+      "retries": 0,
+      "late": 0,
+      "credits": 82,
+      "estimated_usd": 0.0082,
+      "input_tokens": 2455,
+      "output_tokens": 1005,
+      "statuses": {
+        "ok": 36,
+        "incomplete": 9
+      }
+    },
+    "no_retry": {
+      "n": 36,
+      "correct": 17,
+      "accuracy": 0.4722222222222222,
+      "requests": 45,
+      "p95_ms": 9403.9424,
+      "first_p95_ms": 9656.2207,
+      "hits": 7,
+      "hit_rate": 0.15555555555555556,
+      "by_family": {
+        "reasoning": {
+          "n": 12,
+          "correct": 0,
+          "accuracy": 0.0
+        },
+        "coding": {
+          "n": 12,
+          "correct": 5,
+          "accuracy": 0.4166666666666667
+        },
+        "qa": {
+          "n": 12,
+          "correct": 12,
+          "accuracy": 1.0
+        }
+      },
+      "calls": {
+        "large": 15,
+        "small": 23
+      },
+      "retries": 0,
+      "late": 0,
+      "credits": 98,
+      "estimated_usd": 0.0098,
+      "input_tokens": 2455,
+      "output_tokens": 1040,
+      "statuses": {
+        "ok": 25,
+        "incomplete": 9,
+        "uncertain": 11
+      }
+    }
+  },
+  "order": [
+    "no_retry",
+    "rule",
+    "adaptive",
+    "always_large"
+  ],
+  "failures": [
+    {
+      "task": "h-reasoning-01",
+      "prompt": "Three notebooks cost 27 rupees in total. What would 7 notebooks cost at the same unit price?",
+      "expected": "63",
+      "observed": "54",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-02",
+      "prompt": "A store had 92 lamps. It sold 38 and received 15 more. How many are now in stock?",
+      "expected": "69",
+      "observed": "49",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-05",
+      "prompt": "A clock shows 10:48. How many minutes remain until 12:15 on the same day?",
+      "expected": "87",
+      "observed": "225",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-06",
+      "prompt": "Five consecutive integers sum to 115. What is the largest integer?",
+      "expected": "25",
+      "observed": "24",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-07",
+      "prompt": "A reservoir is 40 percent full at 280 litres. How many litres are needed to fill the rest?",
+      "expected": "420",
+      "observed": "400",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-08",
+      "prompt": "A train covers 150 km at 50 km per hour, then 90 km at 90 km per hour. What is its average speed in km per hour for the entire trip?",
+      "expected": "60",
+      "observed": "54",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-09",
+      "prompt": "Ria has four times as many stickers as Aman. She gives him 9 stickers and they now have the same number. How many stickers did Ria have originally?",
+      "expected": "24",
+      "observed": "27",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-10",
+      "prompt": "A machine triples a number then subtracts 4. Applying it twice to the same starting value in sequence gives 47. What was the starting value?",
+      "expected": "7",
+      "observed": "5",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-11",
+      "prompt": "How many two-digit positive integers have digits that sum to 10?",
+      "expected": "9",
+      "observed": "29",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-reasoning-12",
+      "prompt": "A rectangular field has perimeter 70 metres. Its length is 5 metres more than its width. What is its area in square metres?",
+      "expected": "300",
+      "observed": "180",
+      "reason": "answer mismatch",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-coding-02",
+      "prompt": "Return the second item of xs in its original order.",
+      "expected": "xs[1]",
+      "observed": "xs[(len(xs)//2)-1]",
+      "reason": "unsupported or invalid expression",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-coding-04",
+      "prompt": "Return how many times the first value occurs in xs.",
+      "expected": "xs.count(xs[0])",
+      "observed": "xs[0] * xs.count(xs[0])",
+      "reason": "1/12 probes",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-coding-05",
+      "prompt": "Return the second smallest value of xs, counting duplicates.",
+      "expected": "sorted(xs)[1]",
+      "observed": "xs[list.index(min(xs, key=xs.count)) + xs.count(min(xs, key=xs.count))] - xs[list.index(min(xs, key=xs.count))]",
+      "reason": "unsupported or invalid expression",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    },
+    {
+      "task": "h-coding-11",
+      "prompt": "Return the sum of the smallest and largest values multiplied by the number of items in xs.",
+      "expected": "(min(xs) + max(xs)) * len(xs)",
+      "observed": "(sum(xs) + abs(max(xs) - min(xs))) * len(xs)",
+      "reason": "1/12 probes",
+      "model": "qwen2.5:3b",
+      "always_large_correct": false
+    }
+  ],
+  "completed_utc": "2026-12-22T08:29:09.059234+00:00",
+  "environment": "Windows AMD64 Python 3.15.2",
+  "settings": {
+    "options": {
+      "temperature": 0,
+      "seed": 612,
+      "num_ctx": 2048,
+      "num_predict": 96
+    },
+    "credits": {
+      "small": 1,
+      "large": 5
+    },
+    "usd_per_credit": 0.0001,
+    "budget": 6,
+    "target_ms": 120000,
+    "threshold": 0.2,
+    "confidence_floor": 0.65
+  },
+  "profile_ms": {
+    "small": 7441.760900022928,
+    "large": 4626.892000000225
+  },
+  "signature": "0ef3b95a51f1db1b197103152e97da9eb3bc71876188fabed73aad243b919cb7",
+  "backend": "llama.cpp in process / Windows x64 CPU / four threads",
+  "warmups": {
+    "small": {
+      "ms": 1695.6710999947973,
+      "completion": {
+        "text": "3",
+        "probability": 0.8849932830715023,
+        "input_tokens": 37,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 1061.6559000045527
+      }
+    },
+    "large": {
+      "ms": 7189.253499993356,
+      "completion": {
+        "text": "3",
+        "probability": 0.9999999993956732,
+        "input_tokens": 37,
+        "output_tokens": 1,
+        "stop": "stop",
+        "load_ms": 5200.679300003685
+      }
+    }
+  },
+  "splits": {
+    "calibration": "d6df1a69f2697b3fe8de6062186ac4d369196c2e02f209f6da5239a77c134f35",
+    "heldout": "25530b06721e83b969ef025ed376f09facff029969e0dad180a5540fec975849"
+  }
+}

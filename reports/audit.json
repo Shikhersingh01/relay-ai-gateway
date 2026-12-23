@@ -1,0 +1,26 @@
+{
+  "check": "grader controls only",
+  "live_inference": false,
+  "splits": {
+    "calibration": {
+      "counts": {
+        "reasoning": 12,
+        "coding": 12,
+        "qa": 12
+      },
+      "sha256": "d6df1a69f2697b3fe8de6062186ac4d369196c2e02f209f6da5239a77c134f35"
+    },
+    "heldout": {
+      "counts": {
+        "reasoning": 12,
+        "coding": 12,
+        "qa": 12
+      },
+      "sha256": "25530b06721e83b969ef025ed376f09facff029969e0dad180a5540fec975849"
+    }
+  },
+  "unique": 72,
+  "references_accepted": 72,
+  "negative_controls_rejected": 72,
+  "coding_probes": 12
+}

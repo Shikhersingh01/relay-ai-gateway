@@ -1,0 +1,24 @@
+name: Offline checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test gateway without model downloads
+        run: |
+          python3 -m relay audit
+          python3 -m relay export
+          python3 -m unittest discover -s tests -v
+      - name: Test the campus classifiers
+        working-directory: campus
+        run: |
+          python3 -m unittest -v
+          python3 check_export.py
+      - name: Check static release packaging
+        run: python3 package_release.py

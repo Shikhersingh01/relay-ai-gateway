@@ -1,0 +1,44 @@
+{
+  "reasoning": [
+    ["Three notebooks cost 27 rupees in total. What would 7 notebooks cost at the same unit price?", "63"],
+    ["A store had 92 lamps. It sold 38 and received 15 more. How many are now in stock?", "69"],
+    ["Find the missing square number in 1, 4, 9, 16, 25, __.", "36"],
+    ["What is the smallest positive integer divisible by both 8 and 12?", "24"],
+    ["A clock shows 10:48. How many minutes remain until 12:15 on the same day?", "87"],
+    ["Five consecutive integers sum to 115. What is the largest integer?", "25"],
+    ["A reservoir is 40 percent full at 280 litres. How many litres are needed to fill the rest?", "420"],
+    ["A train covers 150 km at 50 km per hour, then 90 km at 90 km per hour. What is its average speed in km per hour for the entire trip?", "60"],
+    ["Ria has four times as many stickers as Aman. She gives him 9 stickers and they now have the same number. How many stickers did Ria have originally?", "24"],
+    ["A machine triples a number then subtracts 4. Applying it twice to the same starting value in sequence gives 47. What was the starting value?", "7"],
+    ["How many two-digit positive integers have digits that sum to 10?", "9"],
+    ["A rectangular field has perimeter 70 metres. Its length is 5 metres more than its width. What is its area in square metres?", "300"]
+  ],
+  "qa": [
+    ["The workshop moved from Cedar Hall to Maple Hall. Which hall now hosts the workshop?", "Maple Hall", "Maple"],
+    ["The parcel was signed for by Leena and delivered by Dev. Who signed for the parcel?", "Leena"],
+    ["The laboratory shuts at dusk each Tuesday for cleaning. On which weekday is it cleaned?", "Tuesday"],
+    ["The Atlas ferry docks at Berth 6. The Delta ferry docks at Berth 9. Which ferry uses Berth 6?", "Atlas", "Atlas ferry"],
+    ["The pilot project uses sensors made in Surat, assembled in Pune and checked in Kochi. In which city was the quality check performed?", "Kochi"],
+    ["Memo: Amber tickets allow entry to Hall C only. Teal tickets allow entry to Hall D only. A visitor has a teal ticket. Which hall can they enter?", "Hall D", "D"],
+    ["Order of finish: Tia crossed before Omar but after Nila. Omar crossed before Chen. Who finished second?", "Tia"],
+    ["The poetry club meets on the same day as the drama club. Drama meets on Thursday. Chess meets on Friday. Which weekday is poetry club?", "Thursday"],
+    ["Line A terminates at Ridge. Line B terminates at Coast. The airport is served only by the line ending at Coast. Which line serves the airport?", "Line B", "B"],
+    ["Records: Ash owns the red drum. Kim owns the white drum. Mo owns the blue drum. The red drum was lent to Mo for the parade. Who owns the borrowed drum?", "Ash"],
+    ["At first the lab stored samples in Vault K. They moved to Vault M in March and Vault P in May of the same year. Where were the samples stored in April?", "Vault M", "M"],
+    ["Of the four proposals, Alder was rejected. Bay and Cedar were deferred. Dune was approved. The approved proposal received a grant. Which proposal received the grant?", "Dune"]
+  ],
+  "coding": [
+    ["Return the largest item in xs.", "max(xs)"],
+    ["Return the second item of xs in its original order.", "xs[1]"],
+    ["Return the sum of xs excluding the final item.", "sum(xs[:-1])"],
+    ["Return how many times the first value occurs in xs.", "xs.count(xs[0])"],
+    ["Return the second smallest value of xs, counting duplicates.", "sorted(xs)[1]"],
+    ["Return the sum of the values at even zero-based indices of xs.", "sum(xs[::2])"],
+    ["Return the sum of the two smallest values in xs, counting duplicates.", "sum(sorted(xs)[:2])"],
+    ["Return the sum of xs after removing exactly one occurrence of its maximum.", "sum(xs) - max(xs)"],
+    ["Return the largest item strictly between the first and last positions in xs.", "max(xs[1:-1])"],
+    ["Return the absolute value of the sum of the first three items of xs.", "abs(sum(xs[:3]))"],
+    ["Return the sum of the smallest and largest values multiplied by the number of items in xs.", "(min(xs) + max(xs)) * len(xs)"],
+    ["Return the sum of xs after discarding exactly one smallest and exactly one largest item.", "sum(xs) - min(xs) - max(xs)"]
+  ]
+}

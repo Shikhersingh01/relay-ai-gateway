@@ -1,0 +1,44 @@
+{
+  "reasoning": [
+    ["An orchard packs 9 boxes with 6 pears each. How many pears are packed?", "54"],
+    ["Find the next number in the doubling sequence 7, 14, 28, 56.", "112"],
+    ["A shirt costs 400 rupees. What is 15 percent of the price?", "60"],
+    ["An hour has 60 minutes. How many minutes are in 3 hours and 25 minutes?", "205"],
+    ["Six buses have 48 seats each. If 31 seats are empty in total, how many passengers are seated?", "257"],
+    ["I am thinking of an integer. I double it and add 11 to get 57. What was the integer?", "23"],
+    ["A data plan costs 180 rupees for the first 4 GB and 25 rupees for each additional GB. How much does 9 GB cost?", "305"],
+    ["A cyclist rides 18 km north and then 24 km east. How many km is the straight line back to the start?", "30"],
+    ["A class has 34 students. 19 play chess and 17 play tennis. Everyone plays at least one. How many play both?", "2"],
+    ["A box has 5 blue, 3 red and 2 white balls. What is the probability of drawing a red ball as a percentage from 0 to 100?", "30"],
+    ["A printer completes 45 pages in 3 minutes. At the same rate how many seconds will it take to print 20 pages?", "80"],
+    ["A venue has 25 rows of 12 seats each. After selling 60 percent of all seats, it adds 4 more rows of 12. How many seats remain unsold?", "168"]
+  ],
+  "qa": [
+    ["Memo: The design review begins on Wednesday. Which weekday is the review?", "Wednesday"],
+    ["The river runs through Alder and joins Lake Mora. Which lake does the river join?", "Lake Mora"],
+    ["Locker 17 belongs to Anya. Locker 21 belongs to Sid. Who has locker 21?", "Sid"],
+    ["The device accepts copper or fibre. The shipping configuration uses fibre. Which material ships by default?", "fibre", "fiber"],
+    ["Exhibit A is in the west hall. Exhibit B is in the north hall. Which exhibit is in the north hall?", "B", "Exhibit B"],
+    ["Log: Ivo entered at 09:10, Mira entered at 08:45 and Tej entered at 09:00. Who entered first?", "Mira"],
+    ["The old office was in Aspen. It moved to Pine in 2023 and to Elm in 2025. Where was the office in 2024?", "Pine"],
+    ["Directory: Team Blue reports to Sia. Team Pine reports to Om. Kavi leads Team Blue. Who does Kavi's team report to?", "Sia"],
+    ["Three grants were considered. Luna won the arts grant. The science grant went to Noor. The remaining grant, for sport, went to Jai. Who won the science grant?", "Noor"],
+    ["An Update: The archive, originally due to open on Friday, will open on Sunday. The café opens on Saturday. Which weekday will the archive open?", "Sunday"],
+    ["Only the bronze plan excludes printing. The gold plan adds delivery. The silver plan includes printing without delivery. What is the cheapest metal tier named here that excludes printing?", "bronze", "bronze plan"],
+    ["The map uses a star for a station, a dot for a café and a triangle for a clinic. The building beside the park has a triangle. Which facility is beside the park?", "clinic"]
+  ],
+  "coding": [
+    ["Return the number of items in xs.", "len(xs)"],
+    ["Return the sum of all values in xs.", "sum(xs)"],
+    ["Return the smallest value in xs.", "min(xs)"],
+    ["Return the last item of xs.", "xs[-1]"],
+    ["Return the sum of the first and last items of xs.", "xs[0] + xs[-1]"],
+    ["Return the largest value minus the smallest value in xs.", "max(xs) - min(xs)"],
+    ["Return how many zeros are in xs.", "xs.count(0)"],
+    ["Return the sum of the items after the first one in xs.", "sum(xs[1:])"],
+    ["Return the sum of the three largest items in xs, counting duplicates.", "sum(sorted(xs)[-3:])"],
+    ["Return the sum of the items at odd zero-based positions in xs.", "sum(xs[1::2])"],
+    ["Return the absolute difference between the first and last items in xs.", "abs(xs[0] - xs[-1])"],
+    ["Return the product of the first two items plus the final item of xs.", "xs[0] * xs[1] + xs[-1]"]
+  ]
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-server="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay Studio · Model routing lab</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#lab"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#284fe0"/><path d="M7 23h6l9-12h7M7 15h6l9 10h7" stroke="white" stroke-width="3.4" fill="none"/><circle cx="26" cy="11" r="3" fill="white"/><circle cx="26" cy="25" r="3" fill="white"/></svg>Relay</a>
+ <nav><a href="#lab" id="labLink">Task lab</a><a href="#benchmark" id="benchLink">Benchmark</a><a href="campus.html" id="campus">Campus demo ↗</a></nav>
+ <span class="state" id="state">Offline practice</span>
+</div></header>
+<main class="wrap">
+<section id="lab">
+ <div class="heading"><div><h1>Model routing lab</h1><p id="intro">Try a task, check your answer and see which models fit your budget.</p></div></div>
+ <div class="columns">
+  <article class="panel">
+   <div class="seg" aria-label="Task family"><button data-kind="reasoning">Reasoning</button><button data-kind="coding">Coding</button><button data-kind="qa">Question answering</button></div>
+   <div class="row progress"><span id="number"></span><div class="arrows"><button id="prev" aria-label="Previous task">←</button><button id="next" aria-label="Next task">→</button></div></div>
+   <h2 id="question"></h2>
+   <p id="guide" class="sub"></p>
+   <label for="answer">Your answer</label>
+   <textarea id="answer" rows="2" maxlength="500"></textarea>
+   <div class="actions"><button id="check" class="primary">Check answer</button><button id="reveal">Show reference</button></div>
+   <div role="status" id="feedback" hidden></div>
+   <div id="solution" hidden></div>
+  </article>
+  <article class="panel">
+   <div class="row"><h2>Routing budget</h2><span class="badge" id="badge">Plan only</span></div>
+   <div class="row budgetLabel"><label for="budget">Per request</label><output for="budget" id="limit"></output></div>
+   <input type="range" id="budget" min="0" max="6" value="6">
+   <div class="row tiny"><span>0 credits</span><span>6 credits</span></div>
+   <div id="tiers">
+    <div class="tier" id="small"><span class="symbol">S</span><div><b>Qwen2.5 · 0.5B</b><span>Small model · 1 credit</span></div><strong></strong></div>
+    <div class="tier" id="large"><span class="symbol">L</span><div><b>Qwen2.5 · 3B</b><span>Large model · 5 credits</span></div><strong></strong></div>
+   </div>
+   <p id="plan"></p>
+   <div id="options" hidden>
+    <div class="row"><label for="time">Latency target</label><select id="time"><option value="1000">1 s</option><option value="10000">10 s</option><option value="30000">30 s</option><option value="120000" selected>120 s</option></select></div>
+    <div class="row"><label for="cache">Cache exact responses</label><input type="checkbox" id="cache" checked></div>
+    <button id="generate" class="primary">Run local models</button>
+   </div>
+   <div id="replayActions" hidden>
+    <button id="replayRun" class="primary">Replay recorded answers</button>
+    <button id="replayClear">Clear demo cache</button>
+   </div>
+   <p class="notice" id="notice">This static demo checks your answers locally. LLM generation needs the Python gateway and both installed models.</p>
+  </article>
+ </div>
+ <article class="panel below" id="replayCard" hidden aria-live="polite">
+   <div class="row"><h2 id="routeTitle">Recorded answer</h2><span class="badge" id="practiceVerdict"></span></div>
+   <p id="replayPrompt"></p><pre id="replayAnswer"></pre>
+   <div class="metrics" id="replayMetrics"></div><div id="replayExplanation"></div>
+   <p class="notice">This replay uses the original calibration answers. Time adds the recorded model calls. The demo cache is separate from the held-out benchmark.</p>
+ </article>
+ <article class="panel below" id="receipt" hidden><div class="row"><h2>Last model response</h2><button id="copyTrace">Save trace</button></div><p id="requestText"></p><pre id="response"></pre><div id="metrics" class="metrics"></div><div id="events"></div></article>
+ <div class="explain">
+   <div><b>01 · Predict</b><p>Compare how often the larger model fixed or spoiled answers on similar calibration tasks.</p></div>
+   <div><b>02 · Check limits</b><p>Reserve credits for each call and compare its measured p95 with the time left.</p></div>
+   <div><b>03 · Retry selectively</b><p>Retry weak answers only when the calibration group showed a benefit and both limits allow it.</p></div>
+ </div>
+</section>
+<section id="benchmark" hidden>
+ <div class="heading"><div><h1>Generative benchmark</h1><p>One held-out task set across four policies. Only first occurrences count toward accuracy.</p></div></div>
+ <article class="panel"><div class="row"><h2 id="resultsTitle"></h2><span class="badge" id="statusLabel"></span></div><p id="explanation"></p>
+ <div id="policyBars" hidden>
+   <div class="barHeader"><strong>Policy</strong><span>Correct out of 36</span><span>Credits per 45 requests</span></div>
+   <div id="bars"></div>
+   <p class="sub">Longer accuracy bars mean more correct answers. Shorter spend bars mean fewer credits. Each scale starts at zero.</p>
+ </div>
+ <div class="scroll" id="scores"></div><details id="failureBox" hidden><summary id="failureSummary"></summary><div id="failures"></div></details></article>
+ <article class="panel below" id="explorer" hidden>
+   <div class="row"><h2>Request explorer</h2><span class="badge" id="traceCount"></span></div>
+   <p class="sub">Inspect the actual held-out requests at six credits. Pick another policy to compare the same prompt.</p>
+   <div class="traceControls">
+    <label>Policy<select id="tracePolicy"><option value="adaptive">Adaptive</option><option value="always_large">Always large</option><option value="rule">20-word rule</option><option value="no_retry">No retry</option></select></label>
+    <label>Request<select id="traceItem"></select></label>
+    <button id="jumpCache">Find cache hit</button><button id="jumpMiss">Find error</button>
+   </div>
+   <h3 id="tracePrompt"></h3>
+   <div class="metrics" id="traceMetrics"></div>
+   <pre id="traceAnswer"></pre><p id="traceReference"></p>
+   <div id="traceEvents"></div>
+ </article>
+ <div class="columns below">
+ <article class="panel"><h2>Evaluation design</h2><div id="design"></div><p class="sub">Each policy gets a fresh cache, the same 36 held-out tasks and nine repeats. The maximum designed hit rate is 20%.</p></article>
+ <article class="panel"><h2>Grader checks</h2><div id="audit"></div><p class="sub">These checks test the scoring code. They use hand-written answers and involve no language model calls.</p></article>
+ </div>
+ <article class="panel below"><h2>Running the benchmark locally</h2><p>With both Qwen2.5 models already available in local Ollama, run these commands from the GitHub project directory.</p><pre>python -m relay doctor
+python -m relay benchmark
+python -m relay export</pre><p class="sub">The Python report includes token usage, request timings, errors and per-family quality. Rebuild the demo to include new measurements.</p></article>
+</section>
+<footer><span>Relay · Local inference research project</span><span>Illustrative pricing · $0.0001 per credit</span></footer>
+</main>
+<script>
+"use strict";
+const DATA=/*CONTENT*/;
+/*GRADER*/
+/*APP*/
+</script>
+</body></html>

@@ -1,0 +1,111 @@
+[login]
+How can I reset my forgotten password
+Account locked after five tries
+My login fails every time
+I need to disable two factor authentication
+The authenticator is still tied to a broken device
+Invalid credentials even after a reset
+Can't get into the portal after switching phones
+Campus sign in OTP did not come by email
+I forgot my passwrod again
+Every university app rejects my username
+The library is open but I cannot sign in to any campus service
+My verification codes go to my previous number
+
+[wifi]
+Wifi disconnects every minute
+I need internet in my room
+Is eduroam broken
+Network unavailable in the computer lab
+How do I connect a tablet to the wireless service
+There is no signal at all inside my dorm
+Connected but nothing online loads
+The router in our block keeps restarting
+I get kicked off the campus wiifi constantly
+No connectivity near the library shelves
+My email works at home but hostel internet drops every hour
+My new laptop cannot join the network with my usual password
+
+[mail]
+Outlook will not refresh
+Email stuck in outbox
+How to clear a full mailbox
+I stopped receiving messages
+My inbox is flooded with spam
+All mail from the registrar is missing
+University e-mail alias change
+My outgoing messages keep getting returned
+Forward everything to another address
+Login works but I cannot send attachments
+Where did the junk messages go
+The mailbox is out of space and I need my course confirmation
+
+[lms]
+Moodle is showing an error
+How can I submit my assignment
+Where is the quiz link
+My grades page is empty
+LMS does not show the latest lecture
+My recorded lessons have no sound
+The homework upload is stuck at half
+Teacher says the slides are available but the page looks empty
+How to resubmit a project after the deadline
+I can see my timetable but the course is absent from Moodle
+The online test closed before I finished
+Signed in fine but I can't download the class notes
+
+[fees]
+My fee payment is stuck
+How do I get a tuition refund
+Lost my receipt for last semester
+My invoice has two extra charges
+Can I split the bill into installments
+Debited twice by the college
+The balance due is not correct
+Paid through my bank but it shows unpaid
+How do I fix an incorrect scholarship amount
+Does the payment portal accept a credit card
+I registered for three courses but was billed for four
+I have a reference number but my transaction is not reflected
+
+[registration]
+Help with course registration
+I want to change sections
+Drop an elective from my schedule
+How can I enroll for the spring semester
+My timetable overlaps on Tuesdays
+No seats available for chemistry
+When is the deadline for adding subjects
+The prerequisite check is wrong
+Can I switch between two lab groups
+I have too many credits and need to withdraw
+I paid my tuition but enrollment still says blocked
+I cannot choose any courses after logging in
+
+[card]
+Student ID went missing
+Please replace my campus badge
+My pass broke this morning
+How can I fix the name on my ID
+The gate will not accept my card
+I have not received my identity document yet
+The entry reader flashes red for me
+How do I get a duplicate after losing my wallet
+My campus crad snapped
+Need to deactivate a stolen pass
+My picture on the student card is blurry
+I paid the replacement fee but my new badge still won't scan
+
+[library]
+Please renew my books
+I need to borrow a novel
+How much is the overdue fine
+The library site is broken
+I need a journal for my thesis
+Can I reserve a textbook for tomorrow
+Unable to use the catalogue from home
+The loan period ends too soon
+How do I access digital research articles
+A returned item is still listed against my name
+Where can I download an ebook for my course
+I can log in but the papers database asks me to pay

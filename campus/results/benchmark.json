@@ -1,0 +1,488 @@
+{
+  "system": "Windows AMD64, Python 3.15.2",
+  "seed": 612,
+  "trials": 5,
+  "unique": 96,
+  "repeats": 24,
+  "fingerprints": {
+    "train": "c5608d81fdbffd699b458efd5213564004d0850bebf856d0933453f38183a2bb",
+    "calibration": "122df322c77680b6b901e4bb52508a10fe91ed67c46736cd6c89849109b0184f",
+    "test": "061e2ac66b3ec3c06c5e5c11bec44d45357caced1930582ad9161417ff479f0c"
+  },
+  "settings": {
+    "max_budget": 8,
+    "target_ms": 20.0,
+    "floor": 0.65,
+    "gain_limit": 0.25,
+    "usd_per_credit": 0.0001
+  },
+  "profile_ms": {
+    "Swift": 0.0529,
+    "Atlas": 5.902
+  },
+  "out_of_fold": {
+    "n": 160,
+    "fixes": 47,
+    "harms": 5
+  },
+  "calibration": [
+    {
+      "n": 32,
+      "correct": 4,
+      "fixes": 25,
+      "harms": 1,
+      "estimate": 0.14705882352941177
+    },
+    {
+      "n": 34,
+      "correct": 27,
+      "fixes": 3,
+      "harms": 1,
+      "estimate": 0.7777777777777778
+    },
+    {
+      "n": 8,
+      "correct": 6,
+      "fixes": 1,
+      "harms": 0,
+      "estimate": 0.7
+    },
+    {
+      "n": 6,
+      "correct": 6,
+      "fixes": 0,
+      "harms": 0,
+      "estimate": 0.875
+    }
+  ],
+  "policies": {
+    "adaptive": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 400,
+      "accuracy": 0.8333333333333334,
+      "p95_ms": 4.0878,
+      "cold_p95_ms": 4.2168,
+      "hit_rate": 0.2,
+      "avg_credits": 285.0,
+      "estimated_usd": 0.0285,
+      "late": 0,
+      "retries": 55,
+      "fixes": 25,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Swift": 325,
+        "Atlas": 210
+      }
+    },
+    "always_large": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 395,
+      "accuracy": 0.8229166666666666,
+      "p95_ms": 5.6165,
+      "cold_p95_ms": 6.3045,
+      "hit_rate": 0.2,
+      "avg_credits": 501.0,
+      "estimated_usd": 0.0501,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Atlas": 480
+      }
+    },
+    "rule": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 315,
+      "accuracy": 0.65625,
+      "p95_ms": 4.0397,
+      "cold_p95_ms": 4.4773,
+      "hit_rate": 0.2,
+      "avg_credits": 245.0,
+      "estimated_usd": 0.0245,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 80,
+      "calls": {
+        "Atlas": 160,
+        "Swift": 320
+      }
+    },
+    "no_retry": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 375,
+      "accuracy": 0.78125,
+      "p95_ms": 3.5467,
+      "cold_p95_ms": 3.7091,
+      "hit_rate": 0.2,
+      "avg_credits": 228.0,
+      "estimated_usd": 0.0228,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Swift": 325,
+        "Atlas": 155
+      }
+    }
+  },
+  "sweep": {
+    "1": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 245,
+      "accuracy": 0.5104166666666666,
+      "p95_ms": 0.5368,
+      "cold_p95_ms": 0.7367,
+      "hit_rate": 0.2,
+      "avg_credits": 96.0,
+      "estimated_usd": 0.0096,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 155,
+      "calls": {
+        "Swift": 480
+      }
+    },
+    "2": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 245,
+      "accuracy": 0.5104166666666666,
+      "p95_ms": 0.5353,
+      "cold_p95_ms": 0.582,
+      "hit_rate": 0.2,
+      "avg_credits": 96.0,
+      "estimated_usd": 0.0096,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 155,
+      "calls": {
+        "Swift": 480
+      }
+    },
+    "3": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 245,
+      "accuracy": 0.5104166666666666,
+      "p95_ms": 0.4118,
+      "cold_p95_ms": 0.4534,
+      "hit_rate": 0.2,
+      "avg_credits": 96.0,
+      "estimated_usd": 0.0096,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 155,
+      "calls": {
+        "Swift": 480
+      }
+    },
+    "4": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 245,
+      "accuracy": 0.5104166666666666,
+      "p95_ms": 0.2744,
+      "cold_p95_ms": 0.2923,
+      "hit_rate": 0.2,
+      "avg_credits": 96.0,
+      "estimated_usd": 0.0096,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 155,
+      "calls": {
+        "Swift": 480
+      }
+    },
+    "5": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 345,
+      "accuracy": 0.71875,
+      "p95_ms": 2.9966,
+      "cold_p95_ms": 3.1262,
+      "hit_rate": 0.2,
+      "avg_credits": 188.0,
+      "estimated_usd": 0.0188,
+      "late": 0,
+      "retries": 0,
+      "fixes": 0,
+      "harms": 0,
+      "reviews": 40,
+      "calls": {
+        "Swift": 365,
+        "Atlas": 115
+      }
+    },
+    "6": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 395,
+      "accuracy": 0.8229166666666666,
+      "p95_ms": 5.1019,
+      "cold_p95_ms": 5.583,
+      "hit_rate": 0.2,
+      "avg_credits": 273.0,
+      "estimated_usd": 0.0273,
+      "late": 0,
+      "retries": 45,
+      "fixes": 20,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Swift": 325,
+        "Atlas": 200
+      }
+    },
+    "7": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 400,
+      "accuracy": 0.8333333333333334,
+      "p95_ms": 3.6494,
+      "cold_p95_ms": 3.9661,
+      "hit_rate": 0.2,
+      "avg_credits": 285.0,
+      "estimated_usd": 0.0285,
+      "late": 0,
+      "retries": 55,
+      "fixes": 25,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Swift": 325,
+        "Atlas": 210
+      }
+    },
+    "8": {
+      "requests": 600,
+      "scored": 480,
+      "correct": 400,
+      "accuracy": 0.8333333333333334,
+      "p95_ms": 4.0878,
+      "cold_p95_ms": 4.2168,
+      "hit_rate": 0.2,
+      "avg_credits": 285.0,
+      "estimated_usd": 0.0285,
+      "late": 0,
+      "retries": 55,
+      "fixes": 25,
+      "harms": 0,
+      "reviews": 0,
+      "calls": {
+        "Swift": 325,
+        "Atlas": 210
+      }
+    }
+  },
+  "failures": [
+    {
+      "text": "Campus sign in OTP did not come by email",
+      "gold": "login",
+      "predicted": "mail",
+      "large": "mail",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "Every university app rejects my username",
+      "gold": "login",
+      "predicted": "card",
+      "large": "card",
+      "path": [
+        "Swift",
+        "Atlas"
+      ],
+      "confidence": 0.14706,
+      "misses": 5
+    },
+    {
+      "text": "The library is open but I cannot sign in to any campus service",
+      "gold": "login",
+      "predicted": "library",
+      "large": "library",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "I get kicked off the campus wiifi constantly",
+      "gold": "wifi",
+      "predicted": "library",
+      "large": "library",
+      "path": [
+        "Atlas"
+      ],
+      "confidence": null,
+      "misses": 5
+    },
+    {
+      "text": "No connectivity near the library shelves",
+      "gold": "wifi",
+      "predicted": "library",
+      "large": "library",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "I can see my timetable but the course is absent from Moodle",
+      "gold": "lms",
+      "predicted": "registration",
+      "large": "registration",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "The online test closed before I finished",
+      "gold": "lms",
+      "predicted": "registration",
+      "large": "registration",
+      "path": [
+        "Swift",
+        "Atlas"
+      ],
+      "confidence": 0.14706,
+      "misses": 5
+    },
+    {
+      "text": "Signed in fine but I can't download the class notes",
+      "gold": "lms",
+      "predicted": "library",
+      "large": "fees",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "I registered for three courses but was billed for four",
+      "gold": "fees",
+      "predicted": "registration",
+      "large": "registration",
+      "path": [
+        "Atlas"
+      ],
+      "confidence": null,
+      "misses": 5
+    },
+    {
+      "text": "No seats available for chemistry",
+      "gold": "registration",
+      "predicted": "wifi",
+      "large": "wifi",
+      "path": [
+        "Atlas"
+      ],
+      "confidence": null,
+      "misses": 5
+    },
+    {
+      "text": "When is the deadline for adding subjects",
+      "gold": "registration",
+      "predicted": "lms",
+      "large": "lms",
+      "path": [
+        "Atlas"
+      ],
+      "confidence": null,
+      "misses": 5
+    },
+    {
+      "text": "Can I switch between two lab groups",
+      "gold": "registration",
+      "predicted": "wifi",
+      "large": "wifi",
+      "path": [
+        "Swift",
+        "Atlas"
+      ],
+      "confidence": 0.14706,
+      "misses": 5
+    },
+    {
+      "text": "I paid my tuition but enrollment still says blocked",
+      "gold": "registration",
+      "predicted": "fees",
+      "large": "fees",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "A returned item is still listed against my name",
+      "gold": "library",
+      "predicted": "card",
+      "large": "card",
+      "path": [
+        "Atlas"
+      ],
+      "confidence": null,
+      "misses": 5
+    },
+    {
+      "text": "Where can I download an ebook for my course",
+      "gold": "library",
+      "predicted": "registration",
+      "large": "fees",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    },
+    {
+      "text": "I can log in but the papers database asks me to pay",
+      "gold": "library",
+      "predicted": "fees",
+      "large": "library",
+      "path": [
+        "Swift"
+      ],
+      "confidence": 0.77778,
+      "misses": 5
+    }
+  ],
+  "names": {
+    "login": "Account access",
+    "wifi": "Network support",
+    "mail": "Student email",
+    "lms": "Learning platform",
+    "fees": "Student finance",
+    "registration": "Course registration",
+    "card": "Campus ID",
+    "library": "Library services"
+  }
+}

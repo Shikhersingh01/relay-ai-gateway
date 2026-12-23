@@ -1,0 +1,16 @@
+.venv/
+dist/
+.env*
+*.key
+*.log
+*.py[cod]
+__pycache__/
+.DS_Store
+reports/*.pending
+reports/.native.lock
+reports/serving.json
+reports/profile.partial.json
+reports/live_status.json
+reports/requests.partial.jsonl
+reports/last_attempt.json
+

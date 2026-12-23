@@ -1,0 +1,175 @@
+[login]
+Reset my password
+My account is locked
+I forgot my login password
+Cannot log in to the student portal
+My two factor code does not work
+Authenticator app lost on my old phone
+Unlock my campus account
+My password expired today
+Sign in fails on every device
+I cannot access my student account
+The portal says invalid credentials
+Need a new MFA token
+Reset link for my password expired
+I lost my phone and cannot verify my login
+Two step verification failed
+I cannot sign into the university portal
+Where do I change my password
+My login OTP never arrives
+I am locked out after too many attempts
+Restore access to my account
+
+[wifi]
+Campus wifi is down
+I cannot connect to wifi
+My laptop keeps disconnecting from the network
+No internet in the hostel
+The wireless connection is slow
+Wifi keeps dropping in my room
+How to connect to eduroam
+Hostel network is not available
+Phone cannot join the wireless network
+No signal from the router
+My laptop says connected without internet
+The internet speed is terrible
+Need wifi setup for a new device
+My connection drops every evening
+Dorm internet stopped working
+The wifi password is rejected
+Cannot get online in the lab
+No network coverage in this building
+Wireless keeps disconnecting during class
+Eduroam authentication fails
+
+[mail]
+Student email is not working
+I cannot send email
+My inbox is empty
+New messages are not arriving
+My mailbox is full
+Outlook stopped syncing
+All my emails go to spam
+Unable to receive mail from faculty
+Set up forwarding on my university email
+My outgoing mail bounces back
+I need a new email address
+Where is the junk folder
+Missing messages from my inbox
+How do I set up campus mail on my phone
+Outlook will not send attachments
+I need more mailbox storage
+Mail delivery has failed
+My email signature is missing
+Received a suspicious message in my inbox
+Student email activation help
+
+[lms]
+I cannot upload my assignment
+Moodle is not opening
+The course page is blank
+Lecture notes are missing from the LMS
+My quiz submission failed
+I cannot see my grades
+Assignment deadline is wrong on Moodle
+Video lectures will not play
+My class is missing on the learning platform
+The online exam keeps freezing
+Where do I submit my homework
+My assignment upload failed
+I cannot open the course materials
+The LMS shows no modules
+My teacher posted slides but I cannot see them
+Unable to download lecture recordings
+Quiz timer stopped
+Marks are missing from my gradebook
+Moodle shows a blank dashboard
+How do I submit a project file
+
+[fees]
+Tuition payment failed
+My fees were deducted twice
+Need my fee receipt
+How do I pay tuition
+My refund is still pending
+The payment gateway is down
+My invoice shows the wrong amount
+Money left my bank but the fee is unpaid
+Hostel fees have been charged twice
+My scholarship credit is missing
+I cannot download my receipt
+What is the tuition due date
+The portal says payment pending
+Request a refund for excess fees
+There is an error on my bill
+Need to pay in installments
+Card charged but no receipt
+Where can I see my outstanding balance
+The transaction failed at checkout
+I paid tuition but it still shows due
+
+[registration]
+I cannot register for classes
+I want to drop a course
+Add a subject to my timetable
+My class schedule has a clash
+I need to change my section
+Enrollment is closed
+How to enroll in an elective
+No seats left in my course
+I need to swap two classes
+The registration window is missing
+Register me for next semester
+There is a prerequisite error during enrollment
+My timetable has conflicting classes
+I want to withdraw from a subject
+Cannot select my electives
+I need approval to add a course
+The section is full
+Course registration is blocked
+How can I join the waitlist
+My credits exceed the semester limit
+
+[card]
+I lost my ID card
+My student card is damaged
+Request a replacement ID
+I need a new campus badge
+My card will not open the gate
+The ID scanner rejects my pass
+My photo is wrong on the identity card
+Where do I collect my student ID
+My access badge stopped working
+The entry gate cannot read my card
+My campus pass is missing
+Need to replace a broken student card
+My ID has the wrong name
+Lost my identity badge yesterday
+Activate my new campus card
+My pass has expired
+Security says my ID is invalid
+I need a duplicate ID card
+The turnstile rejects my badge
+Block my stolen student pass
+
+[library]
+How can I renew a library book
+My book is overdue
+Need access to an online journal
+I have a library fine
+Can I borrow a textbook
+The library catalogue is not loading
+I want to reserve a book
+How to extend my loan
+I cannot access research papers off campus
+Return date for a borrowed book
+The digital library is unavailable
+I lost a library book
+My fine is incorrect
+I need to renew my loans online
+Where can I find ebooks
+The journal database rejects my request
+Book return not updated
+I want to place a hold on a textbook
+Search the catalogue for a reference book
+How do I borrow more books

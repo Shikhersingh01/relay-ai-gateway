@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay · Local AI gateway</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#284fe0"/><path d="M7 23h6l9-12h7M7 15h6l9 10h7" stroke="white" stroke-width="3.4" fill="none"/><circle cx="26" cy="11" r="3" fill="white"/><circle cx="26" cy="25" r="3" fill="white"/></svg>Relay</div>
+  <nav aria-label="Views"><a href="#playground">Playground</a><a href="#benchmark">Benchmark</a><a href="#traces">Trace log</a></nav>
+  <span class="engine" id="engine"><i></i>Connecting</span>
+</div></header>
+<main class="wrap">
+<div role="alert" id="error" hidden></div>
+<section id="playground">
+  <div class="heading"><div><h1>Routing playground</h1><p>Route a campus support ticket within a budget and latency target.</p></div>
+    <button class="light" id="clear"><span data-icon="reset"></span>Clear cache</button>
+  </div>
+  <div class="columns">
+    <form id="controls" class="panel">
+      <div class="row"><h2><span data-icon="ticket"></span>Request</h2><span class="mono muted" id="count"></span></div>
+      <textarea id="prompt" aria-label="Campus ticket" maxlength="500" required>I cannot open my online exam</textarea>
+      <div class="samples"><span>Try</span><button type="button" data-preset="0">Password</button><button type="button" data-preset="1">Wi-Fi</button><button type="button" data-preset="2">Exam</button></div>
+      <div class="line"></div>
+      <div class="row"><label for="budget">Budget per request</label><output for="budget" id="cap">8 credits</output></div>
+      <input type="range" min="1" max="8" value="8" id="budget">
+      <div class="row ends"><span>1 credit</span><span>8 credits</span></div>
+      <p id="afford" class="help"></p>
+      <div class="row setting"><label for="target">Latency target</label>
+        <select id="target"><option value="0.1">0.1 ms</option><option value="0.5">0.5 ms</option><option value="1">1 ms</option><option value="5">5 ms</option><option value="20" selected>20 ms</option><option value="100">100 ms</option></select></div>
+      <div class="row setting"><label for="cache">Response cache</label><input type="checkbox" role="switch" id="cache" checked></div>
+      <button type="submit" id="run" class="primary"><span data-icon="play"></span>Run request<kbd>Ctrl ↵</kbd></button>
+    </form>
+    <article class="panel result">
+      <div class="row"><h2><span data-icon="route"></span>Routing decision</h2><span id="mode" class="tag">Waiting</span></div>
+      <div id="graph" role="img" aria-label="Request path"></div>
+      <div class="stats" aria-live="polite">
+        <div>Final model<strong id="model">—</strong></div>
+        <div>Latency<strong id="time">—</strong></div>
+        <div>Est. cost<strong id="cost">—</strong></div>
+        <div>Cache<strong id="hit">—</strong></div>
+      </div>
+      <div class="response">
+        <div class="row"><h3 id="desk">Running locally…</h3><span id="used" class="mono"></span></div>
+        <p id="answer"></p>
+        <div class="reason"><span data-icon="info"></span><span id="reason"></span></div>
+      </div>
+    </article>
+  </div>
+  <article class="panel trace" id="current"></article>
+</section>
+<section id="benchmark" hidden>
+  <div class="heading"><div><h1>Held-out benchmark</h1><p id="workload"></p></div><a class="light" href="/api/benchmark" download="benchmark.json"><span data-icon="download"></span>Results JSON</a></div>
+  <article class="panel"><h2><span data-icon="chart"></span>Policy comparison</h2><div id="benchTable" class="scroll"></div><p class="help" id="interpret"></p></article>
+  <div class="columns bench">
+    <article class="panel"><h2>Budget sweep</h2><p class="help">Select a cap to inspect its measured trade-off.</p><div id="sweep"></div><p id="sweepLabel"></p></article>
+    <article class="panel"><h2>Where routing failed</h2><p class="help" id="failCount"></p><div id="failures"></div></article>
+  </div>
+  <article class="panel notes"><h2>Method</h2><p id="method"></p><p id="environment"></p></article>
+</section>
+<section id="traces" hidden>
+  <div class="heading"><div><h1>Trace log</h1><p>Last 100 requests in memory. Ticket text is omitted.</p></div><button class="light" id="refresh"><span data-icon="reset"></span>Refresh</button></div>
+  <article class="panel"><div id="history" class="scroll"></div></article>
+  <article class="panel trace" id="inspected" hidden></article>
+</section>
+<footer><span>Relay · Campus support classifier</span><span>Illustrative pricing · 1 credit = $0.0001 · No API charges</span></footer>
+</main>
+</body></html>
